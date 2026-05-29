@@ -44,7 +44,7 @@ Monitors packet activity and identifies unusual traffic spikes.
 ### Device Tracking
 Detects new devices joining the monitored wireless network.
 
-
+```
 ## Project Structure
 SWAS-ESP32-Wireless-IDS/
 │
@@ -55,7 +55,7 @@ SWAS-ESP32-Wireless-IDS/
 │   └── SWAS_Project_Report.pdf
 │
 └── README.md
-
+```
 
 ## Working Principle
 
